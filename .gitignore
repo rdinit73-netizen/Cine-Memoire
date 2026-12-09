@@ -1,0 +1,19 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Android / Google Play Store artifacts & secrets
+android/.gradle/
+android/local.properties
+android/keystore.properties
+android/app/build/
+*.jks
+*.keystore
+*.aab
+*.apk
+**/mapping.txt

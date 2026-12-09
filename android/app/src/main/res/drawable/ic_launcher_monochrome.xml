@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Monochrome Cinema / TV Screen silhouette for Android 13+ themed icons -->
+    <path
+        android:fillColor="#FF000000"
+        android:fillType="evenOdd"
+        android:pathData="M32,33 L76,33 Q80,33 80,37 L80,60 Q80,64 76,64 L32,64 Q28,64 28,60 L28,37 Q28,33 32,33 Z M34.2,37.4 Q32.4,37.4 32.4,39.2 L32.4,57.8 Q32.4,59.6 34.2,59.6 L73.8,59.6 Q75.6,59.6 75.6,57.8 L75.6,39.2 Q75.6,37.4 73.8,37.4 Z" />
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M50.5,43.5 L60,48.5 L50.5,53.5 Z" />
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M51,64 L57,64 L57,69.2 L65.2,69.2 Q67,69.2 67,71 Q67,72.8 65.2,72.8 L42.8,72.8 Q41,72.8 41,71 Q41,69.2 42.8,69.2 L51,69.2 Z" />
+</vector>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171A21" />
+      <stop offset="55%" stop-color="#0E1015" />
+      <stop offset="100%" stop-color="#090A0D" />
+    </linearGradient>
+    <radialGradient id="screenAmbient" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.30" />
+      <stop offset="60%" stop-color="#D97706" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0B0C0E" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="amberFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="45%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+    <linearGradient id="screenGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1F2430" />
+      <stop offset="55%" stop-color="#12151C" />
+      <stop offset="100%" stop-color="#0B0D12" />
+    </linearGradient>
+    <linearGradient id="playGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF3C7" />
+      <stop offset="50%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed dark cinema background -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  <circle cx="256" cy="242" r="215" fill="url(#screenAmbient)" />
+
+  <!-- Subtle outer ring -->
+  <rect x="14" y="14" width="484" height="484" rx="102" fill="none" stroke="#F59E0B" stroke-opacity="0.18" stroke-width="3" />
+
+  <!-- TV / Cinema Widescreen Bezel -->
+  <rect x="76" y="122" width="360" height="224" rx="30" fill="url(#amberFrame)" />
+  <rect x="88" y="134" width="336" height="200" rx="20" fill="url(#screenGlass)" />
+
+  <!-- Widescreen cinema letterbox glow & top sheen -->
+  <rect x="102" y="148" width="308" height="172" rx="12" fill="#090B0F" />
+  <rect x="102" y="166" width="308" height="136" fill="url(#screenAmbient)" />
+
+  <!-- Film sprocket notches (cinema motif inside left/right screen edges) -->
+  <rect x="112" y="176" width="12" height="16" rx="3" fill="#F59E0B" fill-opacity="0.45" />
+  <rect x="112" y="206" width="12" height="16" rx="3" fill="#F59E0B" fill-opacity="0.45" />
+  <rect x="112" y="236" width="12" height="16" rx="3" fill="#F59E0B" fill-opacity="0.45" />
+  <rect x="112" y="266" width="12" height="16" rx="3" fill="#F59E0B" fill-opacity="0.45" />
+
+  <rect x="388" y="176" width="12" height="16" rx="3" fill="#F59E0B" fill-opacity="0.45" />
+  <rect x="388" y="206" width="12" height="16" rx="3" fill="#F59E0B" fill-opacity="0.45" />
+  <rect x="388" y="236" width="12" height="16" rx="3" fill="#F59E0B" fill-opacity="0.45" />
+  <rect x="388" y="266" width="12" height="16" rx="3" fill="#F59E0B" fill-opacity="0.45" />
+
+  <!-- Centered Play Symbol inside Cinema/TV Screen -->
+  <circle cx="256" cy="234" r="50" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="3" />
+  <path d="M240 206 C240 202.5 243.8 200.4 246.8 202.2 L292 229.8 C294.9 231.6 294.9 236.4 292 238.2 L246.8 265.8 C243.8 267.6 240 265.5 240 262 Z" fill="url(#playGold)" />
+
+  <!-- TV Power indicator LED -->
+  <circle cx="256" cy="340" r="3.5" fill="#171A21" />
+
+  <!-- TV Stand Neck & Cinema Pedestal Base -->
+  <rect x="234" y="346" width="44" height="28" rx="4" fill="url(#amberFrame)" />
+  <rect x="166" y="374" width="180" height="18" rx="9" fill="url(#amberFrame)" />
+  <rect x="184" y="378" width="144" height="4" rx="2" fill="#FEF3C7" fill-opacity="0.45" />
+</svg>
